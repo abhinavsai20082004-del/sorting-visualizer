@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🔍 Algorithm Comparison & Analysis Tool
+# 🔍 Sorting Visualizer — Algorithm Comparison & Analysis Tool
 
 **See sorting and searching algorithms race in real time — right in your browser.**
 
 Built with vanilla JavaScript, HTML & CSS. No frameworks, no dependencies, just open and go.
 
-[**🚀 Live Demo**](https://algo-cmp.vercel.app) · [Report a Bug](https://github.com/Yashwanth9898GitHub/algo-cmp/issues) · [Request a Feature](https://github.com/Yashwanth9898GitHub/algo-cmp/issues)
+[**🚀 Live Demo**](https://abhinavsai20082004-del.github.io/sorting-visualizer/) · [Report a Bug](https://github.com/abhinavsai20082004-del/sorting-visualizer/issues) · [Request a Feature](https://github.com/abhinavsai20082004-del/sorting-visualizer/issues)
 
 </div>
 
@@ -21,7 +21,7 @@ Ever wondered *why* your professor keeps saying "Quick Sort is fast, but Merge S
 - Its Big-O time & space complexity
 - A plain-English note on when to use it
 
-No setup. No installs. Just open `index.html` and start experimenting.
+No setup. No installs. Just open `index.html` and start experimenting — or try it live above.
 
 ---
 
@@ -73,8 +73,8 @@ No setup. No installs. Just open `index.html` and start experimenting.
 
 ```bash
 # 1. Clone it
-git clone https://github.com/Yashwanth9898GitHub/algo-cmp.git
-cd algo-cmp
+git clone https://github.com/abhinavsai20082004-del/sorting-visualizer.git
+cd sorting-visualizer
 
 # 2. Open it
 open index.html
@@ -83,6 +83,8 @@ open index.html
 python -m http.server 8000
 # then visit http://localhost:8000
 ```
+
+Or skip all of that and just try the **[live demo](https://abhinavsai20082004-del.github.io/sorting-visualizer/)**.
 
 ---
 
@@ -158,7 +160,7 @@ Blazing fast on sorted data, especially when you'll search the same set repeated
 ## 🗂️ Project Structure
 
 ```
-algo-cmp/
+sorting-visualizer/
 ├── index.html   # Page structure & UI layout
 ├── code.js      # Algorithm implementations & logic
 ├── style.css    # Gradient theme & responsive design
@@ -231,7 +233,7 @@ Open source under the **MIT License**.
 ## 👨‍💻 Author
 
 **abhinavsai20082004-del**
-[@abhinavsai20082004-del](https://github.com/abhinavsai20082004-del) · [algo-cmp on GitHub](https://github.com/Yashwanth9898GitHub/algo-cmp)
+[@abhinavsai20082004-del](https://github.com/abhinavsai20082004-del) · [sorting-visualizer on GitHub](https://github.com/abhinavsai20082004-del/sorting-visualizer)
 
 ## 📚 Further Reading
 

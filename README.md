@@ -6,7 +6,7 @@
 
 Built with vanilla JavaScript, HTML & CSS. No frameworks, no dependencies, just open and go.
 
-[**🚀 Live Demo**](https://abhinavsai20082004-del.github.io/sorting-visualizer/) · [Report a Bug](https://github.com/abhinavsai20082004-del/sorting-visualizer/issues) · [Request a Feature](https://github.com/abhinavsai20082004-del/sorting-visualizer/issues)
+[**🚀 Live Demo**](https://abhinavsai20082004-del.github.io/sorting-visualizer/) ·
 
 </div>
 
